@@ -1,0 +1,9 @@
+Write a program to ask user for a name and ask user what pronouns to use (ie he/him/she/her). 
+Print your story using the users names and pronouns so that it makes sense.
+
+print(0.1 + 0.2)
+-> 0.30000000000000004
+
+print(0.1 + 0.2)
+print(round(0.1 + 0.2)) # rounds to no decimal place
+print(round(0.1 + 0.2, 1)) # rounds to 1 decimal place
