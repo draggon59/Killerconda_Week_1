@@ -1,3 +1,18 @@
+When you instruct Python to run your script. 
+First compiled to something call "byte code" and then routed to something called a virtual machine
+- compile source code (statement in your file) into "byte code"
+- "byte code" is a low-level platform independent representation of your source code 
+- Put your statements into a group of "byte code" instructions by decomposing them into individual steps. 
+- Prior to Python 3.2 the "byte code" of your programs are stored in files that ends in .pyc extension along side your .py code (".pyc" means compiled ".py" source0)
+- Now stored in _pycache_ subdirectory and version is added along with .pyc (ex: script.cpthon-33.pyc) 
+- Execution is sped up by loading the .pyc file instead of compliing again (if there is no change to the source code)
+- Change to source code or differing versions of Python wil trigger a new byte code file
+- Byte code files are one way to ship Python progams - can run a program using only .pyc files
+
+PVM - Python virual machine
+- Big code loop that iterate through your byte code instructions one-by-one to carry out their operations. 
+
+
 Write a program to ask user for a name and ask user what pronouns to use (ie he/him/she/her). 
 Print your story using the users names and pronouns so that it makes sense.
 
